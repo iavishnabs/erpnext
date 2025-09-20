@@ -70,6 +70,7 @@
   "relation",
   "attendance_and_leave_details",
   "attendance_device_id",
+  "default_shift_location",
   "column_break_44",
   "holiday_list",
   "salary_information",
@@ -814,8 +815,13 @@
    "depends_on": "eval:doc.salary_mode == 'Bank'",
    "fieldname": "iban",
    "fieldtype": "Data",
-   "label": "IBAN",
-   "options": "IBAN"
+   "label": "IBAN"
+  },
+  {
+   "fieldname": "default_shift_location",
+   "fieldtype": "Link",
+   "label": "Default Shift Location",
+   "options": "Shift Location"
   }
  ],
  "icon": "fa fa-user",
@@ -823,8 +829,8 @@
  "image_field": "image",
  "is_tree": 1,
  "links": [],
- "modified": "2025-08-29 11:52:12.819878",
- "modified_by": "Administrator",
+ "modified": "2025-09-19 15:54:34.778040",
+ "modified_by": "avishna@gmail.com",
  "module": "Setup",
  "name": "Employee",
  "naming_rule": "By \"Naming Series\" field",
